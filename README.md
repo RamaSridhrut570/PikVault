@@ -33,6 +33,10 @@ PikVault is a versatile image processing application built using Python and Open
    python pikvault.py
    ```
 
+## History
+First built in April 2024, re-uploaded in December 2026
+
+
 ## Usage
 
 - Create a new account or log in with your existing credentials.
